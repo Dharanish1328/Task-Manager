@@ -1,0 +1,224 @@
+2026-02-19 01:08:08,700 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 01:10:06,285 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 01:11:09,175 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 01:11:09,175 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 01:11:09,232 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 01:11:09,247 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 01:11:09,248 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 01:11:09,249 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 06:59:45,603 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 06:59:48,356 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 06:59:48,356 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 06:59:48,402 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 06:59:48,402 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 06:59:48,413 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 06:59:48,414 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:15:16,266 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:15:16,266 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:15:20,594 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:15:20,594 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:15:20,671 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:15:20,671 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:15:20,671 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:15:20,674 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:15:50,801 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:15:50,801 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:15:53,783 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:15:53,783 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:15:53,863 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:15:53,863 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:15:53,863 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:15:53,863 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:16:23,936 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:16:23,936 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:16:26,742 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:16:26,742 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:16:26,802 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:16:26,802 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:16:26,802 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:16:26,804 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:16:56,913 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:16:56,913 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:16:59,605 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:16:59,605 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:16:59,717 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:16:59,730 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:16:59,730 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:16:59,731 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:17:18,691 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:17:18,691 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:17:21,024 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:17:21,024 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:17:21,116 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:17:21,116 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:17:21,116 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:17:21,116 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:29:16,435 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:29:16,435 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:29:19,436 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:29:19,436 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:29:19,549 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:29:19,549 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:29:19,549 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:29:19,549 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 07:39:17,303 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 07:39:17,303 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 07:39:20,032 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:39:20,033 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 07:39:20,109 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 07:39:20,109 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 07:39:20,109 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 07:39:20,109 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 08:06:11,266 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 08:06:11,267 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 08:06:14,852 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 08:06:17,270 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 08:06:17,286 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 08:06:17,392 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 08:06:17,392 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 08:06:17,392 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 08:06:17,392 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 10:03:33,798 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 10:03:33,798 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 10:03:37,767 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 10:03:39,779 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:03:39,779 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:03:39,915 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 10:03:39,915 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_daily_reminders" to job store "default"
+2026-02-19 10:03:39,915 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 10:03:39,915 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 10:22:05,678 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 10:22:05,680 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 10:22:34,174 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:22:34,177 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:22:34,266 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 10:22:34,266 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 10:22:34,267 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 10:22:34,268 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 10:22:40,526 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 10:22:40,526 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 10:23:12,882 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:23:12,882 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:23:12,988 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 10:23:12,989 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 10:23:12,989 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 10:23:12,990 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 10:29:39,268 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 10:29:39,268 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 10:29:41,282 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:29:41,282 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:30:42,802 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:30:42,806 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:31:33,235 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:31:33,245 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:31:33,246 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:31:33,247 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:31:33,248 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:31:33,248 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:31:33,549 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:31:33,552 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:32:00,538 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:32:00,848 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:32:00,854 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:32:19,520 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:32:20,898 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:32:21,159 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:32:21,159 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:35:48,335 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:35:48,336 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:35:48,337 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:35:48,337 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:35:48,337 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:35:48,338 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:35:48,636 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:35:48,636 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:36:57,523 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 10:38:50,138 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:38:50,153 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:38:50,153 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:38:50,153 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:38:50,153 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:38:50,153 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:38:50,446 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:38:50,462 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:39:29,313 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:39:29,313 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:39:29,313 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:39:29,313 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:39:29,313 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:39:29,313 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:39:29,313 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:39:29,329 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:39:29,742 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 10:39:29,743 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 10:39:29,743 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 10:39:29,745 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 10:51:48,948 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 10:51:48,949 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 10:51:50,914 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:51:50,914 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 10:51:50,914 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 10:51:51,305 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 10:51:51,305 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 10:51:51,305 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 10:51:51,307 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 11:14:22,473 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 11:14:22,492 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 12:12:22,060 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 12:12:24,559 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 12:12:24,581 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 12:12:24,583 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 12:12:24,585 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 12:12:24,589 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 12:12:24,589 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 12:12:24,591 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 12:12:24,591 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 12:12:24,932 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 12:12:24,932 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 12:12:24,932 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 12:12:24,932 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 13:25:28,069 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 13:25:30,774 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 13:25:30,790 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 13:25:30,799 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 13:25:30,799 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 13:25:30,799 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 13:25:30,799 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 13:25:30,801 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 13:25:30,801 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 13:25:31,186 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 13:25:31,186 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 13:25:31,186 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 13:25:31,188 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-19 14:28:21,959 - apscheduler.executors.default - WARNING - Run time of job "ReminderScheduler.check_overdue_tasks (trigger: interval[1:00:00], next run at: 2026-02-19 14:25:30 IST)" was missed by 0:02:51.182455
+2026-02-19 15:33:51,667 - apscheduler.executors.default - WARNING - Run time of job "ReminderScheduler.check_overdue_tasks (trigger: interval[1:00:00], next run at: 2026-02-19 16:25:30 IST)" was missed by 0:08:20.892801
+2026-02-19 15:54:24,500 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-19 15:54:24,500 - app.services.reminder_service - INFO - Reminder scheduler stopped
+2026-02-19 15:54:29,335 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-19 15:54:32,757 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 15:54:32,757 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-19 15:54:32,770 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-19 15:54:32,770 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-19 15:54:32,770 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-19 15:54:32,773 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-19 15:54:32,773 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-19 15:54:32,773 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-19 15:54:33,116 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-19 15:54:33,116 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-19 15:54:33,116 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-19 15:54:33,116 - app.services.reminder_service - INFO - Reminder scheduler started

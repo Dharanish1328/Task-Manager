@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8
+    container_name: ai_task_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: ai_video_task_manager
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - ai_task_network
+
+  redis:
+    image: redis:alpine
+    container_name: ai_task_redis
+    restart: always
+    ports:
+      - "6379:6379"
+    networks:
+      - ai_task_network
+
+  backend:
+    build: ./backend
+    container_name: ai_task_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: mysql+pymysql://root:password@mysql/ai_video_task_manager
+      REDIS_HOST: redis
+      SECRET_KEY: ${SECRET_KEY:-your-secret-key-here}
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/logs:/app/logs
+    depends_on:
+      - mysql
+      - redis
+    networks:
+      - ai_task_network
+
+  frontend:
+    build: ./frontend
+    container_name: ai_task_frontend
+    restart: always
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - ai_task_network
+
+volumes:
+  mysql_data:
+
+networks:
+  ai_task_network:
+    driver: bridge

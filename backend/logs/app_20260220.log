@@ -1,0 +1,16 @@
+2026-02-20 10:58:26,881 - app.core.logging - INFO - Starting server on 0.0.0.0:8000
+2026-02-20 10:58:29,487 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-20 10:58:29,488 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-20 10:58:29,494 - app.services.file_service - INFO - Ensured directory exists: uploads
+2026-02-20 10:58:29,496 - app.services.file_service - INFO - Ensured directory exists: uploads\images
+2026-02-20 10:58:29,496 - app.services.file_service - INFO - Ensured directory exists: uploads\videos
+2026-02-20 10:58:29,498 - app.services.file_service - INFO - Ensured directory exists: uploads\audio
+2026-02-20 10:58:29,500 - app.services.file_service - INFO - Ensured directory exists: uploads\documents
+2026-02-20 10:58:29,500 - app.services.file_service - INFO - Ensured directory exists: uploads\temp
+2026-02-20 10:58:29,853 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_overdue_tasks" to job store "default"
+2026-02-20 10:58:29,853 - apscheduler.scheduler - INFO - Added job "ReminderScheduler.check_tomorrow_tasks" to job store "default"
+2026-02-20 10:58:29,856 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-20 10:58:29,856 - app.services.reminder_service - INFO - Reminder scheduler started
+2026-02-20 12:26:06,740 - apscheduler.executors.default - WARNING - Run time of job "ReminderScheduler.check_overdue_tasks (trigger: interval[1:00:00], next run at: 2026-02-20 11:58:29 IST)" was missed by 0:27:37.251967
+2026-02-20 13:59:32,989 - apscheduler.executors.default - WARNING - Run time of job "ReminderScheduler.check_overdue_tasks (trigger: interval[1:00:00], next run at: 2026-02-20 14:58:29 IST)" was missed by 0:01:03.502155
+2026-02-20 15:29:13,573 - apscheduler.executors.default - WARNING - Run time of job "ReminderScheduler.check_overdue_tasks (trigger: interval[1:00:00], next run at: 2026-02-20 15:58:29 IST)" was missed by 0:30:44.086749
